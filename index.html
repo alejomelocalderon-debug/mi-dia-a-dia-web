@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mi día a día</title>
-<meta name="claude:search" content="Panel personal interactivo en español para el día a día. En morado, verde, dorado y negro, abre con un paisaje nocturno donde el sol recorre la agenda de hoy. Se marcan eventos del calendario como hechos, se reprograman, y se llevan finanzas con proyección, salud física y mental y proyectos. Otros nombres: tablero de vida, agenda personal, control de gastos, seguimiento de hábitos.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@600;800&display=swap">
-<link rel="stylesheet" href="estilo.css"></head><body>
+<meta name="claude:search" content="Panel personal interactivo en español para el día a día. En morado, verde, dorado y negro, abre con un paisaje de montañas en 3D, con neblina y luces de ciudad, donde el sol recorre la agenda de hoy sobre paneles de vidrio. Se marcan eventos del calendario como hechos, se reprograman, y se llevan finanzas con proyección, salud física y mental y proyectos. Otros nombres: tablero de vida, agenda personal, control de gastos, seguimiento de hábitos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..600&display=swap">
+<link rel="stylesheet" href="estilo.css"></head><body><canvas id="escena" aria-hidden="true"></canvas>
 <nav aria-label="Secciones"><div class="w"><img src="img/lobo.webp" alt=""><a href="#hoy">Hoy</a><a href="#agenda">Agenda</a><a href="#finanzas">Finanzas</a><a href="#cuerpo">Salud</a><a href="#proyectos">Proyectos</a><button class="pri" data-a="mas">Anotar</button></div></nav>
 <main>
 <section id="s-hoy"><div class="hero" id="hero"><img class="foto" src="img/hoy.webp" alt="Retrato de Alejo"><div class="w"><h1 id="saludo">Hoy</h1><p id="now">Cargando tu agenda…</p></div><svg id="cielo" role="img" aria-label="El sol recorre tu día sobre los cerros; cada punto es un evento"></svg></div>
@@ -48,4 +48,4 @@
 <dialog id="d-mas"><h2>¿Qué anotamos?</h2><div class="row" style="margin:16px 0"><button class="pri" data-a="mov">Gasto o ingreso</button><button class="pri" data-a="nev">Tarea en el calendario</button><button class="pri" data-a="medir">Salud y ánimo</button></div><button class="sec" data-a="cerrar">Cerrar</button></dialog>
 <dialog id="d-casa"><h2 id="casa-t"></h2><p class="soft" style="margin-top:8px">Calienta 5 minutos. Haz 3 rondas con 60 segundos de descanso. Si algo duele, para.</p><ul class="list" id="casa-l"></ul><div class="row" style="margin-top:14px"><button class="pri" data-a="casa-ok">La hice</button><button class="sec" data-a="cerrar">Cerrar</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button data-a="deshacer">Deshacer</button></div><div id="tip" hidden></div>
-<script src="app.js"></script></body></html>
+<script src="escena.js"></script><script src="app.js"></script></body></html>
