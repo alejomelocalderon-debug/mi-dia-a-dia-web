@@ -1,0 +1,18 @@
+/* Asistente por voz: la esfera es el botón; verde = escucha, violeta = piensa, dorado = habla. */
+#asis-b{position:fixed;right:24px;bottom:24px;z-index:6;width:68px;height:68px;padding:0;border-radius:50%;display:grid;place-items:center}
+#asis-b i,#asis-orbe.css{border-radius:50%;background:radial-gradient(circle at 34% 26%,#fff8e4 0 3%,#f3d08a 13%,#b06fe0 42%,#3a1c78 68%,#0d2b22 100%);box-shadow:inset -6px -9px 20px #07050ccc,inset 3px 4px 10px #ffffff55,0 0 26px #a48af499,0 10px 30px -8px #000c}
+#asis-b i{width:58px;height:58px;animation:late2 4.5s ease-in-out infinite}#asis-b:hover i{box-shadow:inset -6px -9px 20px #07050ccc,inset 3px 4px 10px #ffffff88,0 0 44px #e8c681cc,0 10px 30px -8px #000c}@keyframes late2{50%{transform:scale(1.06)}}
+#asis{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;color:var(--ink);background:radial-gradient(90% 60% at 50% 30%,#1c1038f2,#07050cfa 75%);overflow:hidden}
+#asis::backdrop{background:#07050c}
+.asis-in{height:100%;max-width:760px;margin:auto;padding:16px max(16px,env(safe-area-inset-right,0px)) 14px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:10px}
+#asis header,#asis footer,#asis-centro{flex:none}
+#asis-centro{text-align:center}#asis-orbe{width:min(38vh,320px);height:min(38vh,320px);padding:0;border-radius:50%;transition:width .5s var(--sal),height .5s var(--sal)}#asis-cv{width:100%;height:100%;display:block}#asis.charla #asis-orbe{width:min(25vh,200px);height:min(25vh,200px)}#asis-orbe.css canvas{display:none}
+#asis-est{font-size:18px;font-weight:500}#asis-oido{min-height:24px;max-width:56ch;margin:4px auto 0;overflow-wrap:anywhere}
+#asis-log{flex:1;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:12px;padding:6px 2px;scrollbar-width:thin;scrollbar-color:#ffffff33 transparent}#asis-log>:first-child{margin-top:auto}
+#asis-log p{white-space:pre-wrap;overflow-wrap:anywhere}.yo{align-self:flex-end;max-width:84%;padding:9px 15px;border-radius:18px 18px 5px;background:rgba(164,138,244,.2);box-shadow:inset 0 0 0 1px #a48af444}.el{align-self:flex-start;max-width:94%;font-size:18px;line-height:1.5}
+.el .acc{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:15px;color:var(--ver2);margin-top:6px}.el .acc button{color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:6px 4px}.el .acc.pend{color:var(--ink);padding:12px 14px;border-radius:14px;background:#e8c68114;box-shadow:inset 0 0 0 1px #e8c68155}.el .acc.pend button{text-decoration:none;padding:8px 16px}.el .acc.pend .pri{color:#22160a}.el small{display:block;font-size:14px;color:var(--soft);margin-top:4px}.el small a{color:var(--lila);margin-right:12px}
+#asis footer{display:grid;gap:10px}#asis-sug{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#asis-sug button{flex:none;white-space:nowrap}#asis-f{flex-wrap:nowrap}#asis-f input{width:auto}
+#asis-cfg{flex:0 1 auto;overflow-y:auto;display:grid;gap:14px;padding:18px;border-radius:18px;background:rgba(21,15,33,.9);box-shadow:inset 0 0 0 1px var(--line)}#asis-cfg[hidden]{display:none}.mk{font-size:16px;font-weight:400}.mk input{width:22px;min-height:22px;margin:0;flex:none;accent-color:var(--oro)}.mk span{margin:0;flex:1}
+#asis.cfg #asis-centro{display:none}
+@media(max-width:800px){#asis-b{right:12px;bottom:136px}#asis-b i{width:56px;height:56px}}
+@media(max-height:620px){#asis-orbe,#asis.charla #asis-orbe{width:110px;height:110px}}

@@ -78,3 +78,6 @@ nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid var(--l
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(prefers-reduced-transparency:reduce){.g2>div,.gi>div,.w.band:not(.g2,.gi),.fld>.w:not(.gi),#pend>.w,nav,dialog{background:#171024;backdrop-filter:none;-webkit-backdrop-filter:none}}
 @media(max-width:800px){.ce{padding:6px 5px;font-size:16px}}
+
+.est2.pv{color:#ffb4a6}.pgs{display:grid;gap:34px;align-content:start}#pag-l .ln{text-align:left}
+#pag-l .du>span:last-child{padding-top:10px;flex:none}
